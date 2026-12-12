@@ -1,0 +1,6 @@
+*.prof
+*.out
+.env
+*.key
+*.pem
+.DS_Store
